@@ -32,7 +32,7 @@ The repository is organized into the following directories to ensure a clean dat
 *   `📄 customer-segmentation-rfm.pdf`
     *   The complete presentation slide deck detailing the methodology, visual charts, and strategic business conclusions.
 
-## 🚀 How to Navigate
+## How to Navigate
 1.  Check the `customer-segmentation-rfm.pdf` for a high-level visual summary of the findings.
 2.  Explore the `images/` folder to quickly view the standalone charts and graphs.
 3.  Review the `SQL Files/` directory to understand the backend data aggregation logic.
